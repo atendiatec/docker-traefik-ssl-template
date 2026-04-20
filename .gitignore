@@ -1,0 +1,8 @@
+# Environment variables (contains secrets)
+.env
+
+# Let's Encrypt certificate storage (contains private keys)
+acme.json
+
+# Traefik logs
+*.log
