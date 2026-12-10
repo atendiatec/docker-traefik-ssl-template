@@ -147,6 +147,12 @@ Traefik will automatically detect the new service, provision an SSL certificate,
 └── README.md               # This file
 ```
 
+## Author
+
+**Gabriel Tavares** — independent penetration tester and security researcher. Web, API and multi-tenant SaaS pentest: [gabrielsec.com](https://gabrielsec.com)
+
+Related writeup (in Portuguese): [Os headers de segurança que quase ninguém liga no reverse proxy](https://gabrielsec.com/writeups/traefik-security-headers.html)
+
 ## License
 
 MIT License - Copyright (c) 2026 [AtendIA Tec](https://github.com/atendiatec)
